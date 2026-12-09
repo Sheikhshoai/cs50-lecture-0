@@ -107,4 +107,19 @@ END;
 CREATE TRIGGER "buy"
 AFTER INSERT ON "collections"
 BEGIN
-    INSERT INTO "transaction
+    INSERT INTO "transactions" ("title", "action")
+    VALUES (NEW."title", 'bought');
+END;
+
+SELECT  FROM "transactions";
+
+
+ALTER TABLE "collections"
+ADD COLUMN "deleted" INTEGER DEFAULT 0;
+
+UPDATE "collections"
+SET "deleted" = 1
+WHERE "title" = 'Farmers working at dawn';
+
+SELECT  FROM "collections"
+WHERE "deleted" != 1;
