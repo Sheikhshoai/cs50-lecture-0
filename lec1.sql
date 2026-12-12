@@ -49,7 +49,6 @@ WHERE "id" = (
 );
 
 
-// IN
 
 SELECT "title"
 FROM "books"
@@ -64,7 +63,6 @@ WHERE "id" IN (
 );
 
 
-// Joins
 
 SELECT *
 FROM "sea_lions"
@@ -79,7 +77,6 @@ FROM "sea_lions"
 NATURAL JOIN "migrations";
 
 
-// SETS
 
 SELECT "name" FROM "translators"
 INTERSECT
@@ -111,7 +108,6 @@ WHERE "translator_id" = (
     WHERE "name" = 'Margaret Jull Costa'
 );
 
-// Group
 
 SELECT "book_id", AVG("rating") AS "average rating"
 FROM "ratings"

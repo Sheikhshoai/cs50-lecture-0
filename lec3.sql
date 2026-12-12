@@ -1,4 +1,3 @@
--- writing
 
 
 CREATE TABLE "collections" (

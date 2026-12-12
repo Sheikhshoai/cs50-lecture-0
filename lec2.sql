@@ -1,4 +1,3 @@
-// designing
 
 SELECT "author", "title"
 FROM "longlist"
